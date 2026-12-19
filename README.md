@@ -12,6 +12,8 @@ Aplicație nativă pentru macOS, construită în SwiftUI. Lipești adresa și î
 
 Toate versiunile și manualele: [Releases](https://github.com/seotoolpro/seotoolaudit/releases)
 
+📖 Prezentare completă, ghid și noutăți: **[SEOToolAudit pe seotoolpro.ro](https://www.seotoolpro.ro/p/seotoolaudit.html)**
+
 ## 🎬 Video SEOToolAudit
 
 [![SEOToolAudit: tutorial video pe YouTube](https://img.youtube.com/vi/dvLH3DdO2gY/maxresdefault.jpg)](https://youtu.be/dvLH3DdO2gY)
@@ -58,4 +60,4 @@ macOS 14 Sonoma sau mai nou, pe Mac cu Apple Silicon sau Intel.
 
 ---
 
-Autor: Marius Surdu · [seotoolpro.ro](https://seotoolpro.ro) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
+Autor: Marius Surdu · [seotoolpro.ro](https://www.seotoolpro.ro/) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
